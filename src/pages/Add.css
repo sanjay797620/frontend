@@ -1,0 +1,76 @@
+/* Add.css */
+
+.add {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #f8fafc;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.add h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.add form {
+  display: flex;
+  flex-direction: column;
+}
+
+.add input[type="text"],
+.add input[type="email"] {
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.add input:focus {
+  border-color: #38bdf8;
+}
+
+.add label {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #334155;
+}
+
+.add input[type="radio"] {
+  margin-right: 5px;
+}
+
+.add button {
+  margin-top: 15px;
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.add button:hover {
+  background: #1d4ed8;
+}
+
+.gender, .status {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.gender label, .status label {
+  margin-right: 20px;
+}
+.gender span, .status span {
+  margin-right: 10px;
+  font-weight: bold;
+  color: #334155;
+}

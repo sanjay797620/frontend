@@ -1,0 +1,142 @@
+/* 🌈 Background */
+.dashboard-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 📦 Card */
+.dashboard-card {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  color: #fff;
+
+  transition: transform 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+}
+
+/* 🖼 Profile Image */
+.profile-image-section {
+  margin-bottom: 15px;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  border: 4px solid #fff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* 📤 File Input */
+.profile-image-section input {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #fff;
+}
+
+/* 👋 Heading */
+.dashboard-card h2 {
+  margin: 15px 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* 📄 Info Section */
+.info {
+  text-align: left;
+  margin-top: 10px;
+}
+
+.info p {
+  margin: 8px 0;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.info strong {
+  color: #ddd;
+}
+
+/* 🟢 Status Badge */
+.status {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.active {
+  background: #00c853;
+  color: #fff;
+}
+
+.status.inactive {
+  background: #d50000;
+  color: #fff;
+}
+
+/* 🔘 Buttons */
+.btn-group {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* ✏️ Edit Button */
+.edit-btn {
+  background: #ff9800;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #e68900;
+}
+
+/* 🚪 Logout Button */
+.change-password {
+  background: #f44336;
+  color: white;
+}
+
+.change-password:hover {
+  background: #d32f2f;
+}
+
+/* ⏳ Loading */
+.loading {
+  text-align: center;
+  margin-top: 100px;
+  font-size: 22px;
+  color: #555;
+}

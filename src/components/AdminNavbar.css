@@ -1,0 +1,38 @@
+/* Navbar.css */
+
+.navbar {
+  display: flex;
+  position: sticky;
+  top: 0;
+  justify-content: space-between;
+  align-items: center;
+  background: #288578; /* dark blue */
+  padding: 15px 30px;
+  color: white;
+}
+
+.nav-left a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #cbd5f5;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-left a:hover {
+  color: #38bdf8; /* light blue */
+}
+
+.nav-right button {
+  background: #ef4444;
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-right button:hover {
+  background: #dc2626;
+}

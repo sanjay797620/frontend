@@ -1,0 +1,97 @@
+.management {
+  padding: 30px;
+  background: #f1f5f9;
+  min-height: 100vh;
+}
+
+.management h1 {
+  margin-bottom: 20px;
+}
+
+/* Table */
+.management table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Header */
+.management th {
+  background: #2563eb;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+/* Rows */
+.management td {
+  padding: 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Hover */
+.management tr:hover {
+  background: #f8fafc;
+}
+
+/* Buttons */
+.edit-btn {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  margin-right: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background: #16a34a;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+.details-btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.details-btn:hover {
+  background: #2563eb;
+}
+.search-input {
+  padding: 8px;
+  width: 50%;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.pagination {
+  width: 20%;
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+}
+.pagination button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding-top: 10px;
+  margin: 0 5px;
+  border-radius: 5px;
+}

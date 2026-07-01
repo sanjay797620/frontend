@@ -1,0 +1,95 @@
+.details-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: #f4f6f9;
+}
+
+.card1 {
+  width: 400px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+/* Header */
+.card-header {
+  background: #4a90e2;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* Body */
+.card-body {
+  padding: 20px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 6px;
+}
+
+.row span {
+  font-weight: bold;
+  color: #555;
+}
+
+.row p {
+  color: #333;
+}
+
+/* Status colors */
+.active {
+  color: green;
+  font-weight: bold;
+}
+
+.inactive {
+  color: red;
+  font-weight: bold;
+}
+
+/* Footer */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+.back-btn {
+  background: #777;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #555;
+}
+
+.edit-btn:hover {
+  background: #357abd;
+}
+
+/* No data */
+.no-data {
+  text-align: center;
+  margin-top: 100px;
+}
